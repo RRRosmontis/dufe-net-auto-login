@@ -1,0 +1,8 @@
+{
+    "username": "",
+    "password": "",
+    "portal_host": "http://192.168.200.100",
+    "max_attempts": 60,
+    "sleep_seconds": 3,
+    "ping_host": "www.dufe.edu.cn"
+}
